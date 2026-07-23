@@ -611,11 +611,9 @@ https://www.meow.com/mcp
 Based on of provided links above. Only new information not already in previous context is included.
 
 
-1. GENERAL ECOSYSTEM & SEISMIC CORE UPDATES
+# SEISMIC ECOSYSTEM – UPDATES (JUNE 2026)
 
-Sources: Seismic Twitter (@SeismicSys) & Docs (docs.seismic.systems)
-
-New/Updated Information:
+## 1. GENERAL ECOSYSTEM & SEISMIC CORE UPDATES
 - Seismic Testnet is Live. Built alongside 30 financial services companies (fintech startups, regulated institutions, local governments).
 - Seismic Builders Program: Now open to the public. Over 50 startups evaluated. First selected project is Vend.
 - Documentation Hub: Official docs live at docs.seismic.systems with quickstart guide and full "llms.txt" index. Supports private stablecoin stacks with virtual accounts, global payments, and compliance workflows.
@@ -630,11 +628,7 @@ Direct Quotes:
 - "If you're a financial services company looking to integrate stablecoins, reach out at fintech@seismic.systems." – Seismic Twitter
 
 
-2. BLEND UPDATES
-
-Sources: Blend Twitter (@blend_money) & Docs (docs.blend.money)
-
-New/Updated Information:
+## 2. BLEND UPDATES
 - Monad Integration: Blend is now the "earn layer" in Monad's Neobank Stack, alongside Portal (non-custodial wallets).
 - Brookwell Partnership: Blend powering Brookwell's integration with Cap's covered-credit yield (stcUSD) – institutional-grade yield backed by financial guarantees.
 - Compliance as Infrastructure: Compliance built at account level with live, ongoing screening (KYC, OFAC, sanctions). Isolation ensures one flagged account doesn't freeze the entire pool.
@@ -643,19 +637,14 @@ New/Updated Information:
 Direct Quotes:
 - "Non-custodial isn't a philosophy here, it's a risk position. The test is simple: if Blend disappeared tomorrow, can the user still reach their funds?" – Blend Twitter
 - "Stablecoin products are becoming account-based because the market is growing up. Issuers, wallets, custodians, fintechs, PSPs, and banking partners all need clearer records, role allocation, auditability, and controls." – Blend Twitter
-
 - Brookwell is integrating @CapApp via @Blend_Money
 - Brookwell users now have access to Cap's covered-credit yield in their stablecoin savings accounts.
-- Unlike standard DeFi lending, Cap facilitates covered credit with vetted, whitelisted institutional borrowers and underwriters, This creates a lender-protection model designed to keep user funds fully collateralized.
+- Unlike standard DeFi lending, Cap facilitates covered credit with vetted, whitelisted institutional borrowers and underwriters. This creates a lender-protection model designed to keep user funds fully collateralized.
 - Loans are underwritten one by one against overcollateralized backing through a financial guarantee marketplace.
-- If a borrower defaults, the underwriter’s backing is designed to protect lenders.
+- If a borrower defaults, the underwriter's backing is designed to protect lenders.
 
 
-3. VEND UPDATES
-
-Sources: Vend Twitter (@vend_money) & Seismic Twitter
-
-New/Updated Information:
+## 3. VEND UPDATES
 - Seismic Builders Program: Vend selected as first project.
 - Core Concept: Building the "ownership layer for machine commerce" – real machines, real money.
 
@@ -663,11 +652,7 @@ Direct Quote:
 - "Real machines🤖 Real money 💰 No bullshit 💩 Building the ownership layer for machine commerce." – Vend Twitter
 
 
-4. MEOW UPDATES
-
-Sources: Meow Blog & mcp.meow.com
-
-New/Updated Information:
+## 4. MEOW UPDATES
 - AI-Native Business Banking: Fintech platform for businesses – checking accounts, corporate cards, payments, invoicing, treasury.
 - Banking Partner: Services provided by Grasshopper Bank, N.A. (FDIC).
 - MCP Server for AI Agents: Allows AI assistants (Claude, Cursor, ChatGPT, VS Code) to interact with the account.
@@ -680,22 +665,15 @@ Direct Quote:
 - "Meow is the first business banking platform built for AI agents. Through the MCP server and CLI, AI assistants like Claude, Cursor, ChatGPT, and VS Code can form businesses, open accounts, send payments, manage cards, and run invoicing — all through natural language." – Meow Blog
 
 
-5. AVVIO UPDATES
-
-Source: Avvio Website (avvio.xyz)
-
-New/Updated Information:
+## 5. AVVIO UPDATES
 - Global Account: One account for digital life – get paid in USD/EUR, spend anywhere with Visa card (Apple Pay ready), earn up to 7% APY on cash.
 - Virtual Accounts: Dedicated account details for bank transfers across 160+ countries.
 - Self-Custodial: Uses Turnkey for signing; export keys anytime.
 - Security: Face ID login, safe recovery.
+- Beta Availability: US, Europe, UK, Brazil, Mexico, Argentina, India, UAE, China, Hong Kong, Philippines, and Singapore.
 
 
-6. PROMIS UPDATES
-
-Source: Promis Website (promis.fi)
-
-New/Updated Information:
+## 6. PROMIS UPDATES
 - ProUSD Stablecoin: Yield-bearing stablecoin backed by future cashflows.
 - ProUSD: 6-7% APY from DeFi lending (Morpho, Aave).
 - ProUSD+: 10-15% APY backed by real business revenue (US SMBs).
@@ -703,21 +681,13 @@ New/Updated Information:
 - Proof of Reserves: Real-time, on-chain verification that tokens are fully backed.
 
 
-7. PRISM UPDATES
-
-Source: Prism Website (getprism.money)
-
-New/Updated Information:
+## 7. PRISM UPDATES
 - E-Wallet for Foreigners in Vietnam: Top up from home bank (70+ countries or crypto), spend via local QR codes – no local bank account needed.
 - Features: Powered by stablecoins, self-custodial, earns yield on idle balances, cash out to bank anytime.
 - Expanding: Supports QR spending in Vietnam, Philippines, Malaysia, Thailand, and Brazil.
 
 
-8. SPECIE FINANCE UPDATES
-
-Source: Specie Website (specie.finance)
-
-New/Updated Information:
+## 8. SPECIE FINANCE UPDATES
 - Global Trade Banking: Modern banking for trade businesses across 124+ countries.
 - Supported Rails: ACH, PIX, SPEI, SEPA, BRE-B, and more.
 - Yield on Balances: Earn 3%+ APY backed by U.S. treasuries managed by BlackRock.
@@ -725,33 +695,21 @@ New/Updated Information:
 - Privacy Focused: SOC compliant practices.
 
 
-9. BROOKWELL UPDATES
-
-Sources: Brookwell Twitter (@brookwellapp) & LinkedIn
-
-New/Updated Information:
+## 9. BROOKWELL UPDATES
 - Stablecoin Cash Accounts: Fintech company providing stablecoin accounts (not a traditional bank).
 - FDIC Coverage: Up to $50M FDIC3 coverage per account owner through Erebor Bank, N.A.'s sweep program.
 - Elite Spending: Virtual cards for global spending with precise money management (dedicated account numbers per goal).
 - Integration: Brookwell integrating with Blend to offer Cap's covered-credit yield (stcUSD) to its users.
 
 
-10. SHIFT UPDATES
-
-Sources: Shift Website (shift-apply.com) & Twitter (@ShiftApply)
-
-New/Updated Information:
+## 10. SHIFT UPDATES
 - Membership That Pays You Back: Three tiers – Titanium, Obsidian, Infinite – offering up to 5% cashback and up to 5% APY on deposits.
 - Business Payments: Issue unlimited cards, automate invoicing, sync books.
 - Self-Custodial: Assets stay yours; no frozen funds ever.
 - Visa Infinite Card: Access to exclusive concierge, lounges, and travel protection.
 
 
-11. DASHX UPDATES
-
-Sources: DashX Website (dashx.xyz), Documentation, & Twitter (@dashxhq)
-
-New/Updated Information:
+## 11. DASHX UPDATES
 - Cross-Border Payments: Built for seamless crypto payments from send to settle.
 - Multi-Chain: Supports Ethereum, Solana, Arbitrum, Polygon.
 - Payout System: Employee management, payment scheduling (daily, weekly, monthly), multiple chain support.
@@ -761,23 +719,19 @@ New/Updated Information:
 - Compliance: FIU-registered in India with automated KYC and TDS handling.
 
 
-12. PORT MARKETS
-
-Source: Port Markets Website (portmarkets.com)
-
-New/Updated Information:
+## 12. PORT MARKETS
 - Global Trade Finance: Connects stablecoin allocators with short-duration fintech lenders around the world.
 - Programmable Credit: Credit at global scale for buyers and suppliers.
 
 
-SUMMARY TABLE OF KEY UPDATES
+## SUMMARY TABLE OF KEY UPDATES
 Project          | Key New Update
 -----------------|------------------------------------------------------------------
 Seismic Core     | Testnet live; Builders Program launched; documentation hub live
 Blend            | Monad integration; Brookwell partnership for yield
 Vend             | Selected for Seismic Builders Program
 Meow             | AI-native business banking; MCP server for AI agents
-Avvio            | Up to 7% APY; global accounts with Visa card
+Avvio            | Up to 7% APY; global accounts with Visa card; 12 countries for beta
 Promis           | ProUSD (6-7% APY) and ProUSD+ (10-15% APY) detailed
 Prism            | E-wallet for foreigners in Vietnam; QR spending
 Specie           | 3%+ APY on balances; 124+ countries supported
@@ -786,8 +740,6 @@ Shift            | Tiered membership with up to 5% cashback and 5% APY
 DashX            | Multi-chain support; payroll system; subscriptions
 Port Markets     | Global trade finance platform
 
-
-END OF UPDATES
 
 ===============================================================================================
 #pastquiz
@@ -2556,8 +2508,6 @@ Option 3: XP is only available to premium members
 Option 4: XP doesn’t reflect meaningful contributions to the mission
 Correct answer: **XP doesn’t reflect meaningful contributions to the mission**
 
-
-
 [8/25/2025 2:02 PM] SeismicQuizbot#1708
 seismicquiz20 - Question 6
 Which channel is used for sharing tweets that support Seismic’s mission?
@@ -2738,14 +2688,6 @@ Option 3: The encrypted financial backbone of Web3
 Option 4: A meme coin for daily trading
 Correct answer: **The encrypted financial backbone of Web3**
 
-[9/8/2025 2:01 PM] SeismicQuizbot#1708
-seismicquiz22 - Question 5
-Who was the last person to be featured in Spotlight?
-Option 1: Dimitry
-Option 2: Zella
-Option 3: Trotsky
-Option 4: Susmi
-Correct answer: **Trotsky**
 
 [9/8/2025 2:02 PM] SeismicQuizbot#1708
 seismicquiz22 - Question 6
@@ -6460,5 +6402,244 @@ Option 3 NFT royalty tables
 Option 4 validator block logs
 Correct answer: borrower risk data
 
+seismicquiz64 - Question 1
+What does Seismic mainly protect that public chains usually expose?
+Option 1 Chain explorer themes
+Option 2 User financial flows
+Option 3 Token price charts
+Option 4 Validator uptime reports
+Correct answer: User financial flows
+
+seismicquiz64 - Question 2
+Why does Seismic separate encrypted and transparent execution paths?
+Option 1 Faster fee markets
+Option 2 Selective data handling
+Option 3 Validator committee mapping
+Option 4 Cheaper node hardware
+Correct answer: Selective data handling
+
+seismicquiz64 - Question 3
+In private trading, hidden order intent mainly reduces:
+Option 1 Committee churn risk
+Option 2 Governance capture risk
+Option 3 Bridge latency spikes
+Option 4 Strategy sniping risk
+Correct answer: Strategy sniping risk
+
+seismicquiz64 - Question 4
+What does Seismic Reth mainly change for app developers?
+Option 1 Privacy inside execution
+Option 2 Yield inside tokens
+Option 3 Proofs outside wallets
+Option 4 Governance inside bridges
+Correct answer: Privacy inside execution
+
+seismicquiz64 - Question 5
+Summit’s dynamic validator sets mainly support:
+Option 1 Centralized committee licensing
+Option 2 Open network membership
+Option 3 Static genesis access
+Option 4 Fixed operator councils
+Correct answer: Open network membership
+
+seismicquiz64 - Question 6
+What is a known concern for TEE-based privacy systems?
+Option 1 Token supply inflation
+Option 2 Bridge route congestion
+Option 3 Oracle price drift
+Option 4 Side-channel leakage
+Correct answer: Side-channel leakage
+
+seismicquiz64 - Question 7
+“Private but auditable” is closest to:
+Option 1 Permanent anonymity
+Option 2 Forced transparency
+Option 3 Selective disclosure
+Option 4 Manual reconciliation
+Correct answer: Selective disclosure
+
+seismicquiz64 - Question 8
+For AI agents on Seismic, privacy mainly protects:
+Option 1 Frontend theme colors
+Option 2 Token logo assets
+Option 3 Agent strategy behavior
+Option 4 Validator reward schedules
+Correct answer: Agent strategy behavior
+
+seismicquiz64 - Question 9
+What does native privacy reduce for fintech builders?
+Option 1 Validator reward variance
+Option 2 Bridge fee variance
+Option 3 Privacy integration friction
+Option 4 Governance dashboard complexity
+Correct answer: Privacy integration friction
+
+seismicquiz64 - Question 10
+Why does Seismic’s modular stack matter?
+Option 1 Permanent fee removal
+Option 2 Independent layer upgrades
+Option 3 Mandatory wallet rotation
+Option 4 Central validator coordination
+Correct answer: Independent layer upgrades
+
+seismicquiz65 - Question 1
+What does Seismic protect during active computation?
+Option 1 Runtime compute values
+Option 2 Validator reward datasets
+Option 3 Explorer display datasets
+Option 4 Stored wallet records
+Correct answer: Runtime compute values
+
+seismicquiz65 - Question 2
+Which part of the stack handles Seismic’s private execution?
+Option 1 Seismic Reth engine layer
+Option 2 Specie account platform
+Option 3 Prism payment service
+Option 4 Summit consensus coordinator
+Correct answer: Seismic Reth engine layer
+
+seismicquiz65 - Question 3
+What does remote attestation help verify?
+Option 1 Wallet owner identity
+Option 2 Node code integrity
+Option 3 Gas fee stability
+Option 4 Token supply limits
+Correct answer: Node code integrity
+
+seismicquiz65 - Question 4
+Which builder focuses on QR spending for nomads?
+Option 1 Blend treasury platform
+Option 2 Cred credit platform
+Option 3 Via global account
+Option 4 Prism neobank service
+Correct answer: Prism neobank service
+
+seismicquiz65 - Question 5
+Which feature is tied most closely to Blend?
+Option 1 Flexible credit facilities
+Option 2 Money market instruments
+Option 3 QR merchant acceptance
+Option 4 Cross-border payment rails
+Correct answer: Money market instruments
+
+seismicquiz65 - Question 6
+Which corridor is linked to DashX?
+Option 1 SEA Europe payroll route
+Option 2 EU Brazil treasury settlement
+Option 3 Japan Korea gaming route
+Option 4 US India payment corridor
+Correct answer: US India payment corridor
+
+seismicquiz65 - Question 7
+Summit’s dynamic validator sets mainly allow:
+Option 1 Treasury settlement changes
+Option 2 Wallet authorization changes
+Option 3 Bridge routing updates
+Option 4 Validator access changes
+Correct answer: Validator access changes
+
+seismicquiz65 - Question 8
+Which app type benefits most from hidden intent?
+Option 1 Open donation boards
+Option 2 Public creator pages
+Option 3 Private order books
+Option 4 NFT royalty feeds
+Correct answer: Private order books
+
+seismicquiz65 - Question 9
+Via reduces onboarding friction by making flows:
+Option 1 Bridge-heavy and costly
+Option 2 NFT-focused and manual
+Option 3 Validator-gated and technical
+Option 4 Banking-like and simple
+Correct answer: Banking-like and simple
+
+seismicquiz65 - Question 10
+What issue does Specie identify in multi-account trade setups?
+Option 1 Unified balance dashboards
+Option 2 Automatic FX reporting
+Option 3 Reduced approval workload
+Option 4 Trapped cross-border cash
+Correct answer: Trapped cross-border cash
+
+seismicquiz66 - Question 1
+Which Seismic Reth feature keeps smart-contract state confidential?
+Option 1 Dynamic committee rotation
+Option 2 Private storage support
+Option 3 Public state indexing
+Option 4 Cross-chain bridge settlement
+Correct answer: Private storage support
+
+seismicquiz66 - Question 2
+Why can custom privacy stacks make fintech products slower?
+Option 1 Complex validator incentives
+Option 2 Broader governance delays
+Option 3 Slow wallet recovery
+Option 4 Extra network requests
+Correct answer: Extra network requests
+
+seismicquiz66 - Question 3
+Which TEE property protects data while an application is running?
+Option 1 Hardware-isolated compute
+Option 2 Automatic policy enforcement
+Option 3 Encrypted bridge routing
+Option 4 Public state replication
+Correct answer: Hardware-isolated compute
+
+seismicquiz66 - Question 4
+In a private prediction market, what should remain confidential?
+Option 1 Public result data
+Option 2 Validator reward schedule
+Option 3 Final settlement timing
+Option 4 Hidden betting positions
+Correct answer: Hidden betting positions
+
+seismicquiz66 - Question 5
+Which TEE-enabled use case gives software direct control over funds?
+Option 1 Private autonomous wallets
+Option 2 Permissioned validator committees
+Option 3 Shared trading dashboards
+Option 4 Public treasury reports
+Correct answer: Private autonomous wallets
+
+seismicquiz66 - Question 6
+What is the main market benefit of a private order book?
+Option 1 Reduced intent leakage
+Option 2 Lower trading fees
+Option 3 Permanent price stability
+Option 4 Automatic liquidity growth
+Correct answer: Reduced intent leakage
+
+seismicquiz66 - Question 7
+What does Summit start fresh at every new epoch?
+Option 1 Epoch fee schedule
+Option 2 Fresh Simplex instance
+Option 3 Cross-chain routing table
+Option 4 Wallet permission registry
+Correct answer: Fresh Simplex instance
+
+seismicquiz66 - Question 8
+Which private capability is specifically associated with Blend?
+Option 1 Money market instruments
+Option 2 Flexible credit accounts
+Option 3 Cross-border payment tools
+Option 4 Unified trade balances
+Correct answer: Money market instruments
+
+seismicquiz66 - Question 9
+Which Via policy lowers the entry barrier for new businesses?
+Option 1 Mandatory treasury deposits
+Option 2 Locked settlement rules
+Option 3 No minimum balance policy
+Option 4 Regional validator approval
+Correct answer: No minimum balance policy
+
+seismicquiz66 - Question 10
+What does Specie seek to give global trade firms?
+Option 1 Unified liquidity control
+Option 2 Permissioned token markets
+Option 3 Automated validator rewards
+Option 4 Public staking tools
+Correct answer: Unified liquidity control
 
 End of Document
